@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JDialog.java to edit this template
  */
-package View;
+package view;
 
 import javax.swing.JOptionPane;
 
@@ -29,7 +29,6 @@ public class JDlgElzProduto extends javax.swing.JDialog {
        jFmtElzMarca.setEnabled(valor);
        jFmtElzCodigoDeBarra.setEnabled(valor);
        jTxtElzCodigo.setEnabled(valor);
-       jChbElzAtivo.setEnabled(valor);
        jPwfElzSenha.setEnabled(valor);
        jBtnElzConfirmar.setEnabled(valor);
        jBtnElzCancelat.setEnabled(valor);
@@ -62,7 +61,6 @@ public class JDlgElzProduto extends javax.swing.JDialog {
         jTxtElzCodigo = new javax.swing.JTextField();
         jTxtElzNome = new javax.swing.JTextField();
         jTxtElzDescricao = new javax.swing.JTextField();
-        jChbElzAtivo = new javax.swing.JCheckBox();
         jFmtElzMarca = new javax.swing.JFormattedTextField();
         jBtnElzIncluir = new javax.swing.JButton();
         jLblCpf = new javax.swing.JLabel();
@@ -115,8 +113,6 @@ public class JDlgElzProduto extends javax.swing.JDialog {
 
         jLblElzApelido.setText("Descrição");
 
-        jChbElzAtivo.setText("ativo");
-
         jBtnElzIncluir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagens/incluir.png"))); // NOI18N
         jBtnElzIncluir.setText("Incluir");
         jBtnElzIncluir.addActionListener(new java.awt.event.ActionListener() {
@@ -160,9 +156,7 @@ public class JDlgElzProduto extends javax.swing.JDialog {
                                     .addComponent(jLblElzPreco, javax.swing.GroupLayout.Alignment.LEADING)
                                     .addComponent(jFmtElzDataNascimento, javax.swing.GroupLayout.DEFAULT_SIZE, 199, Short.MAX_VALUE)
                                     .addComponent(jLblElzCodigoDeBarras, javax.swing.GroupLayout.Alignment.LEADING))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(jChbElzAtivo)
-                                .addGap(145, 145, 145))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                                 .addComponent(jLblElzNome)
                                 .addGap(234, 234, 234)
@@ -217,21 +211,16 @@ public class JDlgElzProduto extends javax.swing.JDialog {
                             .addComponent(jLblElzCategoria)
                             .addComponent(jLblElzCodigoDeBarras))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                                    .addComponent(jPwfElzSenha, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(jFmtElzCodigoDeBarra, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 28, Short.MAX_VALUE)
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                                    .addComponent(jBtnElzConfirmar)
-                                    .addComponent(jBtnElzCancelat)
-                                    .addComponent(jBtnElzExcluir)
-                                    .addComponent(jBtnElzAlterar)
-                                    .addComponent(jBtnElzIncluir)))
-                            .addGroup(layout.createSequentialGroup()
-                                .addComponent(jChbElzAtivo)
-                                .addGap(0, 0, Short.MAX_VALUE))))
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(jPwfElzSenha, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jFmtElzCodigoDeBarra, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 28, Short.MAX_VALUE)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(jBtnElzConfirmar)
+                            .addComponent(jBtnElzCancelat)
+                            .addComponent(jBtnElzExcluir)
+                            .addComponent(jBtnElzAlterar)
+                            .addComponent(jBtnElzIncluir)))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(0, 0, Short.MAX_VALUE)
                         .addComponent(jBtnElzPesquisar)))
@@ -322,7 +311,6 @@ public class JDlgElzProduto extends javax.swing.JDialog {
     private javax.swing.JButton jBtnElzExcluir;
     private javax.swing.JButton jBtnElzIncluir;
     private javax.swing.JButton jBtnElzPesquisar;
-    private javax.swing.JCheckBox jChbElzAtivo;
     private javax.swing.JFormattedTextField jFmtElzCodigoDeBarra;
     private javax.swing.JFormattedTextField jFmtElzDataNascimento;
     private javax.swing.JFormattedTextField jFmtElzMarca;
