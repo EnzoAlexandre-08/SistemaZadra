@@ -19,7 +19,7 @@ st.write("3. Estudar programação")
 
 st.header("Minha imagem")
 
-st.image("foto.png", width=250)
+st.write("Esta é minha página pessoal!")
 
 st.header("Interatividade")
 
@@ -48,4 +48,3 @@ if st.button("Enviar mensagem"):
         st.write("Mensagem:", mensagem)
     else:
         st.warning("Digite uma mensagem antes de enviar.")
-
