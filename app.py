@@ -1,79 +1,84 @@
 
 import streamlit as st
 
+st.set_page_config(page_title="Minha Página", page_icon="💻")
+
 # Página inicial
-st.title("Meu Portfólio Pessoal")
-st.write("Bem-vindo ao meu portfólio! Conheça um pouco sobre mim.")
+st.title("Minha Página")
+st.write("Olá! Seja bem-vindo à minha página.")
 
-# Sobre mim
-st.header("Sobre mim")
+st.header("Um pouco sobre mim")
 
-st.write("Meu nome é Enzo.")
-st.write("Sou estudante do curso Técnico em Informática no IFMS.")
-st.write("Sou uma pessoa que gosta de aprender coisas novas.")
-st.write("Tenho interesse por tecnologia e programação.")
-st.write("Gosto de videogames, UFC e artes marciais.")
+st.write("""
+Meu nome é Enzo Alexandre.
+Sou estudante do curso Técnico em Informática no IFMS.
+Gosto de mexer com computadores e aprender coisas novas.
+No meu tempo livre, gosto de jogar videogame.
+Também gosto de acompanhar o UFC e as lutas.
+""")
 
-# Imagem relacionada à tecnologia
-st.header("Minha imagem")
-st.image("https://images.unsplash.com/photo-1516321318423-f06f85e504b3", width=400)
+st.image(
+    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    caption="Tecnologia",
+    width=400
+)
 
-# Formação acadêmica
+# Formação
 st.header("Minha formação")
 
 st.write("Curso: Técnico em Informática")
-st.write("Instituição: Instituto Federal de Mato Grosso do Sul (IFMS)")
+st.write("Instituição: IFMS - Campus Ponta Porã")
 st.write("Semestre: 6º semestre")
 
-st.subheader("Disciplinas que mais gosto")
+st.write("Disciplinas que mais gosto:")
 st.write("- Programação")
 st.write("- Banco de Dados")
 st.write("- Desenvolvimento Web")
 
-# Habilidades e interesses
+# Habilidades e hobbies
 st.header("Minhas habilidades")
 
+st.write("Minhas habilidades:")
 st.write("- Facilidade para aprender")
 st.write("- Trabalho em equipe")
 st.write("- Conhecimentos em programação")
 
-st.subheader("Meus hobbies")
-
+st.write("Coisas que gosto de fazer:")
 st.write("- Jogar videogame")
-st.write("- Assistir UFC")
-st.write("- Aprender sobre tecnologia")
+st.write("- Assistir lutas do UFC")
+st.write("- Mexer com tecnologia")
 
-st.subheader("Área da informática que gostaria de trabalhar")
+st.write("""
+Na informática, gostaria de trabalhar com programação
+e desenvolvimento de sistemas, pois acho interessante
+criar programas e aprender como eles funcionam.
+""")
 
-st.write("Tenho interesse em trabalhar com desenvolvimento de sistemas e programação, criando aplicações e soluções utilizando tecnologia.")
-
-# Formulário interativo
+# Formulário do visitante
 st.header("Conheça o visitante")
 
 nome = st.text_input("Qual é o seu nome?")
-
-idade = st.number_input("Qual é a sua idade?", min_value=0, max_value=120)
+idade = st.number_input("Qual é a sua idade?", min_value=0, max_value=120, step=1)
 
 curso = st.selectbox(
-    "Qual curso você tem interesse?",
+    "Qual curso você gostaria de fazer?",
     ["Informática", "Agricultura", "Medicina", "Engenharia", "Outro"]
 )
 
 mensagem = st.text_area("Deixe uma mensagem:")
 
-# Exibe as informações do visitante
+# Mostra as informações preenchidas
 if st.button("Exibir informações"):
-    st.subheader("Informações do visitante")
-
+    st.subheader("Dados do visitante")
     st.write("Nome:", nome)
     st.write("Idade:", idade)
-    st.write("Curso de interesse:", curso)
+    st.write("Curso escolhido:", curso)
     st.write("Mensagem:", mensagem)
 
     if idade >= 18:
-        st.success("O visitante é maior de idade!")
+        st.write("Você é maior de idade.")
     else:
-        st.warning("O visitante é menor de idade!")
+        st.write("Você é menor de idade.")
 
 # Calculadora
 st.header("Calculadora")
@@ -82,30 +87,28 @@ st.header("Calculadora")
 numero1 = st.number_input("Digite o primeiro número:", key="numero1")
 numero2 = st.number_input("Digite o segundo número:", key="numero2")
 
-# Escolhe a operação matemática
 operacao = st.selectbox(
-    "Escolha uma operação:",
+    "Escolha a operação:",
     ["Adição", "Subtração", "Multiplicação", "Divisão"]
 )
 
-# Realiza o cálculo escolhido
+# Faz a operação escolhida
 if st.button("Calcular"):
-
     if operacao == "Adição":
         resultado = numero1 + numero2
-        st.success("Resultado: " + str(resultado))
+        st.write("Resultado:", resultado)
 
     elif operacao == "Subtração":
         resultado = numero1 - numero2
-        st.success("Resultado: " + str(resultado))
+        st.write("Resultado:", resultado)
 
     elif operacao == "Multiplicação":
         resultado = numero1 * numero2
-        st.success("Resultado: " + str(resultado))
+        st.write("Resultado:", resultado)
 
     elif operacao == "Divisão":
         if numero2 != 0:
             resultado = numero1 / numero2
-            st.success("Resultado: " + str(resultado))
+            st.write("Resultado:", resultado)
         else:
             st.error("Não é possível dividir por zero!")
